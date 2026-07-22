@@ -1,0 +1,5 @@
+[build]
+  publish = "public"
+
+# Functions live in netlify/functions (default). The reminders function
+# declares its own schedule via `export const config`.
